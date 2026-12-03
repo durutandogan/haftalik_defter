@@ -1,6 +1,6 @@
-// Supabase proje bilgilerin buraya gelecek (Project Settings > API).
-// "anon / publishable" anahtar herkese açık olabilir: veriyi giriş ve veritabanı kuralları korur.
+// Supabase proje bilgileri. Publishable anahtar herkese açık olabilir:
+// veriyi giriş zorunluluğu ve veritabanı kuralları korur.
 window.DEFTER_CONFIG = {
-  supabaseUrl: "",
-  supabaseKey: ""
+  supabaseUrl: "https://rvhcivthzoroyobyllkr.supabase.co",
+  supabaseKey: "sb_publishable_X9-KMjE59ffaSxVlU9Xw2w_xn_x64D3"
 };
